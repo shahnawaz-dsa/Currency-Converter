@@ -1,0 +1,535 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #5bc0eb;
+    font-family: "Courier New", monospace;
+}
+
+/* Main container */
+.converter {
+    width: 420px;
+    padding: 30px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: #111;
+
+    text-shadow: 3px 3px 0 #f8d66d;
+}
+
+/* Card */
+.converter-card {
+    background: #fff4df;
+
+    border: 4px solid #111;
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow: 8px 8px 0 #111;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+/* Amount */
+.input-group {
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    height: 55px;
+
+    padding: 0 15px;
+
+    font-size: 22px;
+    font-family: inherit;
+    font-weight: bold;
+
+    background: #fff;
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    outline: none;
+}
+
+input:focus {
+    background: #fffbdc;
+}
+
+/* Currency row */
+.currency-row {
+    display: flex;
+    align-items: end;
+    gap: 12px;
+
+    margin-bottom: 30px;
+}
+
+.currency-box {
+    flex: 1;
+}
+
+.arrow {
+    font-size: 28px;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+
+/* Select */
+.select-box {
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+
+    background: #fff;
+
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    padding: 0 10px;
+}
+
+.flag {
+     max-width: 2rem;
+    margin-right: 7px;
+}
+
+select {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* Button */
+button {
+    width: 100%;
+    height: 60px;
+
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    background: #f7c948;
+
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 5px 5px 0 #111;
+
+    transition: 0.15s;
+}
+
+button:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0 #111;
+}
+
+button:active {
+    transform: translate(5px, 5px);
+    box-shadow: 0 0 0 #111;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .converter {
+        width: 100%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .converter-card {
+        padding: 22px;
+    }
+
+    .currency-row {
+        gap: 7px;
+    }
+
+    .arrow {
+        font-size: 22px;
+    }
+}
+.msg {
+    width: 100%;
+    padding: 12px;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+    background: #f3d6f4;
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    box-shadow: 4px 4px 0 #111;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #5bc0eb;
+    font-family: "Courier New", monospace;
+
+    overflow: hidden;
+}
+
+/* Main */
+.converter {
+    width: 430px;
+    padding: 25px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-size: 38px;
+    color: #111;
+
+    margin-bottom: 25px;
+
+    text-shadow: 4px 4px 0 #f7c948;
+
+    animation: titleFloat 3s ease-in-out infinite;
+}
+
+@keyframes titleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Card */
+.converter-card {
+    background: #fff4df;
+
+    border: 4px solid #111;
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow: 9px 9px 0 #111;
+
+    animation: cardFloat 4s ease-in-out infinite;
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+@keyframes cardFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* Stop floating slightly when interacting */
+.converter-card:hover {
+    animation-play-state: paused;
+    transform: translateY(-4px);
+    box-shadow: 12px 12px 0 #111;
+}
+
+/* Labels */
+label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Amount */
+.input-group {
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    height: 55px;
+
+    padding: 0 15px;
+
+    background: white;
+
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: inherit;
+    font-size: 21px;
+    font-weight: bold;
+
+    transition: 0.2s ease;
+}
+
+input:hover {
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 0 #111;
+}
+
+input:focus {
+    background: #fffbdc;
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 0 #111;
+}
+
+/* Currency row */
+.currency-row {
+    display: flex;
+    align-items: end;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.currency-box {
+    flex: 1;
+}
+
+.arrow {
+    font-size: 28px;
+    font-weight: bold;
+
+    padding-bottom: 10px;
+
+    transition: transform 0.3s ease;
+}
+
+.currency-row:hover .arrow {
+    transform: translateX(4px);
+}
+
+/* Select */
+.select-box {
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 10px;
+
+    background: white;
+
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    transition: 0.2s ease;
+}
+
+.select-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 4px 4px 0 #111;
+}
+
+.flag {
+    width: 30px;
+    height: 22px;
+
+    object-fit: cover;
+
+    margin-right: 8px;
+
+    border: 1px solid #111;
+}
+
+/* Select */
+select {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* Message */
+.msg {
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+    background: #f3d6f4;
+
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    box-shadow: 4px 4px 0 #111;
+
+    transition: 0.2s ease;
+}
+
+.msg:hover {
+    transform: translateY(-3px);
+    box-shadow: 6px 6px 0 #111;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    height: 60px;
+
+    border: 3px solid #111;
+    border-radius: 10px;
+
+    background: #f7c948;
+
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 5px 5px 0 #111;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background 0.15s ease;
+}
+
+/* Button hover */
+.btn:hover {
+    background: #ffd95a;
+
+    transform: translate(-2px, -2px);
+
+    box-shadow: 7px 7px 0 #111;
+}
+
+/* Button click */
+.btn:active {
+    transform: translate(4px, 4px);
+
+    box-shadow: 1px 1px 0 #111;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+
+    body {
+        overflow: auto;
+        padding: 20px 0;
+    }
+
+    .converter {
+        width: 100%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .converter-card {
+        padding: 22px;
+    }
+
+    .currency-row {
+        gap: 7px;
+    }
+
+    .arrow {
+        font-size: 21px;
+    }
+
+    .select-box {
+        padding: 0 6px;
+    }
+
+    .flag {
+        width: 26px;
+    }
+
+    select {
+        font-size: 14px;
+    }
+}
+.flag {
+    width: 30px;
+    height: 22px;
+    object-fit: cover;
+    margin-right: 8px;
+
+    border: none;
+    border-radius: 3px;
+    
+}
+@font-face {
+    font-family: "ArcadeGamer";
+    src: url("./fonts/ArcadeGamer.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "ArcadeGamer", sans-serif;
+}
